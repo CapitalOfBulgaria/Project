@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работница городской администрации</title>
+   <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            color: white;
+            background-image: url('Town003.jpg'); /* Твоя фоновая картинка игры */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .overlay {
+            background: rgba(235, 138, 121, 0.5); /* Полупрозрачный оверлей для читаемости текста */
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            max-width: 650px;
+        }
+        h1 {
+            font-size: 3em;
+            margin: 0 0 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            animation: fadeIn 1s ease-in;
+        }
+        .text-block {
+            font-size: 1.4em;
+            margin: 20px 0;
+            line-height: 1.5;
+            opacity: 0;
+            animation: fadeInUp 1s ease-in 0.5s forwards;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            color: black;
+            padding: 15px 40px;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .text-block { font-size: 1.2em; }
+            .overlay { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <video src="video-2.mp4" muted autoplay loop poster="Town003.jpg">
+        <img src="Town003.jpg" alt="Видео не загрузилось">
+    </video>
+
+    <div class="overlay">
+        <h1>Симулятор работы ответственного сотрудника городской администрации</h1>
+        <div class="text-block">
+            Динамичная 2D-игра на Unity с захватывающим геймплеем. Исследуй миры, собирай бонусы и побеждай боссов!
+        </div>
+        <div class="text-block">
+            Идеально для фанатов аркад и приключений. Скачай сейчас и окунись в приключение!
+        </div>
+        <a href="game.apk" class="download-btn" download>Скачать APK</a>
+        
+    </div>
+  
+</head>
+<body>
+    
+</body>
+</html>
